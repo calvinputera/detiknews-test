@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --surface: #ffffff;
+  --surface-subtle: #f8f9fa;
+  --surface-muted: #f1f3f5;
+  --surface-elevated: #ffffff;
+  --surface-ad: #f4f5f7;
+  --surface-live: #0b1636;
+  --scrim: #0f172a;
+
+  --ink-primary: #1a1d24;
+  --ink-secondary: #4b5563;
+  --ink-muted: #6b7280;
+  --ink-inverse: #ffffff;
+
+  --line: #e5e7eb;
+  --line-strong: #d1d5db;
+
+  --brand-primary: #21409a;
+  --brand-primary-light: #3b73ce;
+  --brand-primary-tint: #eef3fc;
+  --brand-primary-text: #21409a;
+  --brand-navy: #132866;
+
+  --brand-accent: #ee5a24;
+  --brand-accent-hover: #d64815;
+  --brand-accent-tint: #fff3ee;
+
+  --brand-yellow: #ffd43b;
+  --brand-green: #2b8a3e;
+  --brand-danger: #e03131;
+
+  --campaign-start: #5c6b43;
+  --campaign-mid: #838e59;
+  --campaign-end: #b8a369;
+  --campaign-card: #f6f4ec;
+
+  --social-whatsapp: #25d366;
+  --social-facebook: #1877f2;
+  --social-instagram: #e1306c;
+  --social-linkedin: #0a66c2;
+  --social-youtube: #ff0000;
+  --social-x: #111827;
+
+  --avatar-blue: #21409a;
+  --avatar-orange: #ee5a24;
+  --avatar-red: #dc2626;
+  --avatar-teal: #0d9488;
+}
+
+[data-theme="dark"] {
+  --surface: #0b1120;
+  --surface-subtle: #111827;
+  --surface-muted: #1e293b;
+  --surface-elevated: #172033;
+  --surface-ad: #151e30;
+  --surface-live: #070e23;
+  --scrim: #020617;
+
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #ffffff;
+
+  --line: #263248;
+  --line-strong: #334155;
+
+  --brand-primary: #2952c8;
+  --brand-primary-light: #4982e3;
+  --brand-primary-tint: #172546;
+  --brand-primary-text: #8eb2ff;
+  --brand-navy: #0e1c47;
+
+  --brand-accent: #f46d3b;
+  --brand-accent-hover: #ee5a24;
+  --brand-accent-tint: #2d1b16;
+
+  --brand-yellow: #fbbf24;
+  --brand-green: #4ade80;
+  --brand-danger: #f87171;
+
+  --campaign-start: #374128;
+  --campaign-mid: #4e5635;
+  --campaign-end: #6b5e3c;
+  --campaign-card: #1a2219;
+
+  --social-whatsapp: #25d366;
+  --social-facebook: #3b82f6;
+  --social-instagram: #ec4899;
+  --social-linkedin: #38bdf8;
+  --social-youtube: #ef4444;
+  --social-x: #334155;
+
+  --avatar-blue: #3b82f6;
+  --avatar-orange: #f97316;
+  --avatar-red: #ef4444;
+  --avatar-teal: #14b8a6;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Semantic Colors */
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-ad: var(--surface-ad);
+  --color-surface-live: var(--surface-live);
+  --color-scrim: var(--scrim);
+
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-inverse: var(--ink-inverse);
+
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-light: var(--brand-primary-light);
+  --color-brand-primary-tint: var(--brand-primary-tint);
+  --color-brand-primary-text: var(--brand-primary-text);
+  --color-brand-navy: var(--brand-navy);
+
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-hover: var(--brand-accent-hover);
+  --color-brand-accent-tint: var(--brand-accent-tint);
+
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-green: var(--brand-green);
+  --color-brand-danger: var(--brand-danger);
+
+  --color-campaign-card: var(--campaign-card);
+
+  --color-social-whatsapp: var(--social-whatsapp);
+  --color-social-facebook: var(--social-facebook);
+  --color-social-instagram: var(--social-instagram);
+  --color-social-linkedin: var(--social-linkedin);
+  --color-social-youtube: var(--social-youtube);
+  --color-social-x: var(--social-x);
+
+  --color-avatar-blue: var(--avatar-blue);
+  --color-avatar-orange: var(--avatar-orange);
+  --color-avatar-red: var(--avatar-red);
+  --color-avatar-teal: var(--avatar-teal);
+
+  /* Typography Scale */
+  --text-display: 1.875rem;
+  --text-display--line-height: 1.25;
+
+  --text-headline-xl: 1.625rem;
+  --text-headline-xl--line-height: 1.3;
+
+  --text-headline-lg: 1.375rem;
+  --text-headline-lg--line-height: 1.35;
+
+  --text-headline-md: 1.0625rem;
+  --text-headline-md--line-height: 1.4;
+
+  --text-headline-sm: 0.875rem;
+  --text-headline-sm--line-height: 1.45;
+
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.75;
+
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.65;
+
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.45;
+
+  --text-micro: 0.75rem;
+  --text-micro--line-height: 1.4;
+
+  /* Container Widths */
+  --container-site: 71.25rem;
+  --container-article: 47.5rem;
+
+  /* Spacing & Dimension*/
+  --spacing-section: 2rem;
+  --spacing-panel: 1.5rem;
+  --spacing-card: 1rem;
+  --spacing-compact: 0.75rem;
+  --spacing-gutter: 1.25rem;
+  --spacing-sidebar: 20rem;
+  --spacing-drawer: 21rem;
+  --spacing-dropdown-w: 30rem;
+  --spacing-header: 3.5rem;
+  --spacing-thumb-xs: 4.5rem;
+  --spacing-thumb-sm: 6.25rem;
+  --spacing-thumb-md: 10.5rem;
+  --spacing-story-w: 8.25rem;
+  --spacing-story-h: 12.5rem;
+  --spacing-hero-h: 25rem;
+  --spacing-hero-mobile: 17rem;
+  --spacing-ad-top: 5.5rem;
+  --spacing-ad-box: 15.625rem;
+
+  /* Radius & Shadows */
+  --radius-card: 0.5rem;
+  --radius-feature: 0.75rem;
+  --radius-pill: 9999px;
+
+  /* Aspect Ratios */
+  --aspect-card: 16 / 10;
+  --aspect-photo: 4 / 3;
+  --aspect-portrait: 3 / 4;
+
+  --shadow-card: 0 2px 10px rgb(15 23 42 / 0.06);
+  --shadow-dropdown: 0 12px 32px rgb(15 23 42 / 0.14);
+  --shadow-drawer: 8px 0 32px rgb(15 23 42 / 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--surface);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+  }
+}
+
+@layer utilities {
+  .bg-brand-gradient {
+    background: linear-gradient(
+      90deg,
+      var(--brand-primary) 0%,
+      var(--brand-primary-light) 100%
+    );
+  }
+
+  .bg-karhutla-gradient {
+    background: linear-gradient(
+      120deg,
+      var(--campaign-start) 0%,
+      var(--campaign-mid) 55%,
+      var(--campaign-end) 100%
+    );
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .max-h-overlay {
+    max-height: 75dvh;
+  }
+
+  .grid-portal-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-panel);
+  }
+
+  @media (min-width: 64rem) {
+    .grid-portal-layout {
+      grid-template-columns: minmax(0, 1fr) var(--spacing-sidebar);
+      align-items: start;
+    }
+  }
+}

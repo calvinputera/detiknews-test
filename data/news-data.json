@@ -1,0 +1,837 @@
+{
+  "navigation": {
+    "channels": [
+      { "label": "detikNews", "href": "/?category=detiknews", "slug": "detiknews" },
+      { "label": "detikFinance", "href": "/?category=detikfinance", "slug": "detikfinance" },
+      { "label": "detikHot", "href": "/?category=detikhot", "slug": "detikhot" },
+      { "label": "detikInet", "href": "/?category=detikinet", "slug": "detikinet" },
+      { "label": "detikSport", "href": "/?category=detiksport", "slug": "detiksport" },
+      { "label": "detikOto", "href": "/?category=detikoto", "slug": "detikoto" },
+      { "label": "detikTravel", "href": "/?category=detiktravel", "slug": "detiktravel" },
+      { "label": "detikFood", "href": "/?category=detikfood", "slug": "detikfood" },
+      { "label": "detikHealth", "href": "/?category=detikhealth", "slug": "detikhealth" },
+      { "label": "Wolipop", "href": "/?category=wolipop", "slug": "wolipop" },
+      { "label": "20Detik", "href": "/?category=20detik", "slug": "20detik" },
+      { "label": "Daerah", "href": "/#daerah", "slug": "daerah", "hasDropdown": true }
+    ],
+    "subChannels": [
+      { "label": "Adsmart", "href": "/#adsmart", "slug": "adsmart", "badgeColor": "green" },
+      { "label": "Terpopuler", "href": "/#terpopuler", "slug": "terpopuler" },
+      { "label": "Hoax or Not", "href": "/?tag=cek-fakta", "slug": "hoax-or-not" },
+      { "label": "Suara Pembaca", "href": "/#suara-pembaca", "slug": "suara-pembaca" },
+      { "label": "Pemilu", "href": "/?tag=pilpres-2024", "slug": "pemilu", "badgeColor": "red" },
+      { "label": "Indonesia Bersinar", "href": "/?category=detiknews", "slug": "indonesia-bersinar" }
+    ],
+    "regionalChannels": [
+      { "label": "detikJateng", "href": "/?category=detiknews", "slug": "detikjateng" },
+      { "label": "detikJatim", "href": "/?category=detiknews", "slug": "detikjatim" },
+      { "label": "detikJabar", "href": "/?category=detiknews", "slug": "detikjabar" },
+      { "label": "detikSulsel", "href": "/?category=detiknews", "slug": "detiksulsel" },
+      { "label": "detikSumut", "href": "/?category=detiknews", "slug": "detiksumut" },
+      { "label": "detikBali", "href": "/?category=detiktravel", "slug": "detikbali" },
+      { "label": "detikSumbagsel", "href": "/?category=detiknews", "slug": "detiksumbagsel" },
+      { "label": "detikJogja", "href": "/?category=detiknews", "slug": "detikjogja" },
+      { "label": "detikKalimantan", "href": "/?category=detiknews", "slug": "detikkalimantan" }
+    ],
+    "services": [
+      { "label": "For Your Business", "href": "/#layanan", "slug": "fyb" },
+      { "label": "Pasang Mata", "href": "/#layanan", "slug": "pasang-mata" },
+      { "label": "adsmart", "href": "/#layanan", "slug": "adsmart-svc" },
+      { "label": "detikEvent", "href": "/#layanan", "slug": "detik-event" },
+      { "label": "Trans Snow World", "href": "/#layanan", "slug": "trans-snow" },
+      { "label": "Trans Studio", "href": "/#layanan", "slug": "trans-studio" },
+      { "label": "Flying Over Indonesia", "href": "/#layanan", "slug": "flying-over" },
+      { "label": "berbuatbaik.id", "href": "/#layanan", "slug": "berbuatbaik" },
+      { "label": "ziswafctarsa.id", "href": "/#layanan", "slug": "ziswaf" },
+      { "label": "Signature Awards", "href": "/#layanan", "slug": "signature-awards" }
+    ]
+  },
+  "campaignBanner": {
+    "id": "stop-karhutla",
+    "badgeTitle": "STOP KARHUTLA",
+    "badgeSubtitle": "by detikcom",
+    "ctaLabel": "PEDULI KARHUTLA",
+    "title": "Kotim Siapkan 1.000 Bibit Pohon, Lahan Bekas Karhutla Jadi Sasaran Penghijauan",
+    "timeAgo": "1 jam yang lalu",
+    "imageSrc": "/images/news/news-karhutla-hd.png",
+    "slug": "kotim-siapkan-1000-bibit-pohon-lahan-bekas-karhutla"
+  },
+  "liveStream": {
+    "id": "detiksore-live",
+    "programName": "detikSore",
+    "title": "SE Guru Non-ASN, Akhiri Era Guru Honorer?",
+    "viewersCount": "14.329 sedang menonton",
+    "imageSrc": "/images/news/news-live-studio-hd.png",
+    "isLive": true
+  },
+  "popularTags": [
+    { "id": "tag-1", "label": "virus corona", "slug": "virus-corona", "isHot": true },
+    { "id": "tag-2", "label": "formula e", "slug": "formula-e", "isHot": true },
+    { "id": "tag-3", "label": "pilpres 2024", "slug": "pilpres-2024", "isHot": true },
+    { "id": "tag-4", "label": "keris pangeran diponegoro", "slug": "keris-pangeran-diponegoro" },
+    { "id": "tag-5", "label": "bpjs kesehatan", "slug": "bpjs-kesehatan" }
+  ],
+  "searchTrends": [
+    { "rank": 1, "query": "papua", "isTrending": true, "type": "trending" },
+    { "rank": 2, "query": "k-talk", "isTrending": true, "type": "trending" },
+    { "rank": 3, "query": "gibran", "isTrending": true, "type": "trending" },
+    { "rank": 4, "query": "silva", "isTrending": false, "type": "trending" },
+    { "rank": 5, "query": "212", "isTrending": false, "type": "trending" },
+    { "query": "fyb", "isTrending": true, "type": "promoted" },
+    { "query": "Laubloom", "isTrending": false, "type": "promoted" },
+    { "query": "Universitas Negeri Malang", "isTrending": false, "type": "promoted" },
+    { "query": "Archipelago Hotels", "isTrending": false, "type": "promoted" }
+  ],
+  "articles": [
+    {
+      "id": "art-1",
+      "slug": "damkar-butuh-waktu-2-jam-saat-evakuasi-buaya-besar",
+      "title": "Damkar Butuh Waktu 2 Jam Saat Evakuasi Buaya Besar dari Kanal Permukiman",
+      "excerpt": "Petugas pemadam kebakaran bersama tim penyelamat satwa berhasil mengevakuasi seekor buaya muara berukuran besar yang muncul di saluran air warga.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Peristiwa",
+      "author": "Rizky Ramadhan",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 13:15 WIB",
+      "timeAgo": "15 menit yang lalu",
+      "image": {
+        "src": "/images/news/hero-crocodile-hd.png",
+        "alt": "Petugas Damkar mengevakuasi buaya besar di tepi kanal",
+        "caption": "Foto: Tim Rescue Damkar saat mengamankan buaya berukuran tiga meter di area kanal."
+      },
+      "tags": ["evakuasi buaya", "damkar", "peristiwa", "satwa liar"],
+      "summaryPoints": [
+        "Warga melaporkan kemunculan buaya sepanjang hampir tiga meter di saluran air dekat permukiman.",
+        "Tim gabungan Damkar dan BKSDA membutuhkan waktu dua jam karena medan berlumpur dan arus air cukup deras.",
+        "Buaya berhasil diamankan dalam kondisi hidup untuk selanjutnya direhabilitasi di pusat konservasi."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Petugas Dinas Penanggulangan Kebakaran dan Penyelamatan (Damkar) membutuhkan waktu sekitar dua jam untuk mengevakuasi seekor buaya berukuran besar yang muncul di kanal dekat permukiman warga pada Kamis siang."
+        },
+        {
+          "type": "paragraph",
+          "content": "Laporan pertama diterima pos jaga sekitar pukul 10.30 WIB setelah beberapa warga melihat pergerakan satwa tersebut di antara semak ilalang tepi saluran air. Tim rescue langsung diterjunkan ke lokasi dengan perlengkapan pengamanan satwa liar."
+        },
+        {
+          "type": "readAlso",
+          "readAlso": {
+            "title": "BMKG Ungkap Daerah Berpotensi Cuaca Buruk Saat Libur Nataru",
+            "slug": "bmkg-ungkap-daerah-berpotensi-cuaca-buruk-saat-libur-nataru"
+          }
+        },
+        {
+          "type": "heading",
+          "content": "Medan Berlumpur Jadi Tantangan Utama Evakuasi"
+        },
+        {
+          "type": "paragraph",
+          "content": "Komandan regu penyelamat menjelaskan bahwa kontur tanah yang lembek serta kedalaman lumpur membuat petugas harus ekstra hati-hati agar tidak memicu reaksi agresif dari buaya."
+        },
+        {
+          "type": "paragraph",
+          "content": "Setelah tali pengikat terpasang dengan aman, enam petugas bersama-sama mengangkat buaya tersebut ke bak kendaraan operasional. Satwa kemudian diserahkan kepada Balai Konservasi Sumber Daya Alam (BKSDA) untuk pemeriksaan kesehatan."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-101",
+          "author": "Budi Santoso",
+          "avatarColor": "orange",
+          "timeAgo": "8 menit yang lalu",
+          "content": "Apresiasi tinggi untuk tim Damkar yang selalu sigap menangani berbagai laporan warga, mulai dari kebakaran sampai evakuasi satwa liar.",
+          "likes": 24,
+          "dislikes": 1,
+          "repliesCount": 1,
+          "replies": [
+            {
+              "id": "c-101-r1",
+              "author": "Andi Pratama",
+              "avatarColor": "red",
+              "timeAgo": "5 menit yang lalu",
+              "content": "Setuju banget, respon mereka biasanya paling cepat dan profesional di lapangan.",
+              "likes": 9,
+              "dislikes": 0,
+              "repliesCount": 0
+            }
+          ]
+        },
+        {
+          "id": "c-102",
+          "author": "Siti Rahma",
+          "avatarColor": "blue",
+          "timeAgo": "12 menit yang lalu",
+          "content": "Semoga warga sekitar tetap berhati-hati terutama saat debit air naik di musim hujan seperti ini.",
+          "likes": 11,
+          "dislikes": 0,
+          "repliesCount": 0
+        }
+      ],
+      "isHeadline": true,
+      "popularRank": 1,
+      "viewsCount": 48200,
+      "type": "article"
+    },
+    {
+      "id": "art-2",
+      "slug": "agk-ungkap-hubungannya-dengan-airlangga-baik-baik-saja",
+      "title": "AGK Ungkap Hubungannya dengan Airlangga: Baik-baik Saja, Kita Saling Sapa",
+      "excerpt": "Ketua Umum Partai Golkar menegaskan bahwa komunikasi internal partai berjalan harmonis menjelang agenda konsolidasi nasional.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Politik",
+      "author": "Fajar Nugraha",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 12:40 WIB",
+      "timeAgo": "35 menit yang lalu",
+      "image": {
+        "src": "/images/news/news-politics-hd.png",
+        "alt": "Konferensi pers pimpinan partai politik di podium",
+        "caption": "Foto: Suasana konferensi pers usai pertemuan konsolidasi pengurus pusat."
+      },
+      "tags": ["politik", "airlangga hartarto", "partai golkar", "konsolidasi"],
+      "summaryPoints": [
+        "Hubungan komunikasi antar-tokoh senior partai dipastikan tetap solid dan cair.",
+        "Pertemuan rutin tetap dijadwalkan untuk membahas agenda strategis pembangunan daerah.",
+        "Isu ketegangan internal dibantah langsung usai rapat pimpinan di Jakarta."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Di sela kegiatan konsolidasi nasional di Jakarta, jajaran pimpinan partai menyampaikan bahwa hubungan komunikasi dengan Airlangga Hartarto tetap berjalan hangat dan konstruktif tanpa kendala berarti."
+        },
+        {
+          "type": "paragraph",
+          "content": "Pernyataan tersebut disampaikan langsung menjawab spekulasi sejumlah pengamat mengenai dinamika internal menjelang penyusunan program kerja tahun mendatang."
+        },
+        {
+          "type": "readAlso",
+          "readAlso": {
+            "title": "Proyek Giant Sea Wall Telan Rp 1.840 Triliun, Prabowo Sebut Tak Bisa Ditunda",
+            "slug": "proyek-giant-sea-wall-telan-rp-1840-triliun"
+          }
+        },
+        {
+          "type": "heading",
+          "content": "Fokus Mengawal Program Prioritas Nasional"
+        },
+        {
+          "type": "paragraph",
+          "content": "Dalam keterangan persnya, seluruh kader diinstruksikan untuk menjaga soliditas dan memfokuskan energi pada pengawalan kebijakan ekonomi rakyat serta penguatan koordinasi fraksi di parlemen."
+        },
+        {
+          "type": "paragraph",
+          "content": "Ia juga menambahkan bahwa perbedaan pandangan dalam forum diskusi adalah hal wajar dalam organisasi modern, selama keputusan akhir dijalankan bersama secara konsisten."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-201",
+          "author": "Hendra Wijaya",
+          "avatarColor": "teal",
+          "timeAgo": "20 menit yang lalu",
+          "content": "Yang terpenting stabilitas politik tetap terjaga supaya program pembangunan ekonomi berjalan lancar.",
+          "likes": 17,
+          "dislikes": 2,
+          "repliesCount": 0
+        }
+      ],
+      "popularRank": 2,
+      "viewsCount": 36900,
+      "type": "article"
+    },
+    {
+      "id": "art-3",
+      "slug": "bank-mandiri-tegaskan-komitmen-perkuat-pengawasan-ekspansi-digital",
+      "title": "Bank Mandiri Tegaskan Komitmen Perkuat Pengawasan di Tengah Ekspansi Layanan Digital",
+      "excerpt": "Transformasi perbankan digital terus didorong dengan tata kelola risiko serta keamanan data nasabah yang semakin ketat.",
+      "category": "detikFinance",
+      "categorySlug": "detikfinance",
+      "subCategory": "Moneter & Perbankan",
+      "author": "Dewi Lestari",
+      "authorRole": "Tim detikFinance",
+      "publishedAt": "Kamis, 03 Des 2026 11:50 WIB",
+      "timeAgo": "1 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-jakarta-city-hd.png",
+        "alt": "Kawasan gedung perkantoran finansial Sudirman Jakarta",
+        "caption": "Foto: Kawasan pusat bisnis Sudirman Jakarta sebagai sentra aktivitas perbankan nasional."
+      },
+      "tags": ["bank mandiri", "perbankan digital", "ekonomi", "tata kelola"],
+      "summaryPoints": [
+        "Bank Mandiri memperkuat sistem pengawasan transaksi real-time untuk melindungi nasabah ritel dan korporasi.",
+        "Volume transaksi aplikasi mobile tumbuh signifikan sepanjang kuartal berjalan.",
+        "Investasi pada infrastruktur keamanan siber ditingkatkan guna mengimbangi ekspansi produk."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Bank Mandiri menegaskan komitmennya untuk terus memperkuat tata kelola dan pengawasan internal seiring pesatnya pertumbuhan transaksi di ekosistem perbankan digital."
+        },
+        {
+          "type": "paragraph",
+          "content": "Direktur Kepatuhan menekankan bahwa inovasi layanan finansial harus selalu berjalan beriringan dengan prinsip kehati-hatian dan perlindungan menyeluruh bagi seluruh nasabah."
+        },
+        {
+          "type": "readAlso",
+          "readAlso": {
+            "title": "Transjakarta Tunggu Keputusan Pemprov DKI soal Kenaikan Tarif",
+            "slug": "transjakarta-tunggu-keputusan-pemprov-dki-soal-tarif"
+          }
+        },
+        {
+          "type": "heading",
+          "content": "Peningkatan Keamanan Siber dan Literasi Nasabah"
+        },
+        {
+          "type": "paragraph",
+          "content": "Selain pembaruan teknologi deteksi anomali berbasis analitik, perseroan juga gencar mengedukasi masyarakat mengenai keamanan bertransaksi secara daring agar terhindar dari modus penipuan sosial."
+        },
+        {
+          "type": "video",
+          "videoTitle": "20Detik: Strategi Perbankan Jaga Keamanan Transaksi Akhir Tahun",
+          "videoDuration": "02:14"
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-301",
+          "author": "Dimas Saputra",
+          "avatarColor": "blue",
+          "timeAgo": "40 menit yang lalu",
+          "content": "Bagus sekali langkah pengawasannya, sekarang hampir semua pembayaran harian pakai mobile banking.",
+          "likes": 14,
+          "dislikes": 0,
+          "repliesCount": 0
+        }
+      ],
+      "isTopFeatured": true,
+      "popularRank": 3,
+      "viewsCount": 31400,
+      "type": "article"
+    },
+    {
+      "id": "art-4",
+      "slug": "menag-potensi-radikal-di-ri-kecil-banget-tapi-kadang-itu-yang-bahaya",
+      "title": "Menag: Potensi Radikal di RI Kecil Banget tapi Kadang Itu yang Bahaya",
+      "excerpt": "Menteri Agama mengingatkan pentingnya literasi keagamaan yang moderat di lingkungan kampus dan sekolah agar bibit intoleransi tidak berkembang.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Nasional",
+      "author": "Ahmad Fauzi",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 11:20 WIB",
+      "timeAgo": "1 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-kemenag.png",
+        "alt": "Menteri Agama berdialog dalam acara kampus di Jakarta",
+        "caption": "Foto: Menteri Agama saat menghadiri dialog kebangsaan bersama mahasiswa."
+      },
+      "tags": ["menag", "moderasi beragama", "kampus", "nasional"],
+      "summaryPoints": [
+        "Menteri Agama menyoroti pentingnya deteksi dini terhadap penyebaran paham ekstrem di ruang digital.",
+        "Kolaborasi antara perguruan tinggi dan tokoh masyarakat menjadi kunci menjaga kerukunan.",
+        "Program penguatan moderasi beragama akan diperluas ke seluruh provinsi."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Menteri Agama menyampaikan bahwa secara persentase potensi radikalisme di Indonesia tergolong sangat kecil, namun kewaspadaan kolektif tetap tidak boleh kendur."
+        },
+        {
+          "type": "paragraph",
+          "content": "Berbicara di hadapan civitas akademika, ia menyoroti bagaimana ruang digital sering dimanfaatkan kelompok tertentu untuk menyebarkan narasi eksklusif kepada generasi muda."
+        },
+        {
+          "type": "readAlso",
+          "readAlso": {
+            "title": "AGK Ungkap Hubungannya dengan Airlangga: Baik-baik Saja, Kita Saling Sapa",
+            "slug": "agk-ungkap-hubungannya-dengan-airlangga-baik-baik-saja"
+          }
+        },
+        {
+          "type": "heading",
+          "content": "Peran Kampus sebagai Ruang Dialog Terbuka"
+        },
+        {
+          "type": "paragraph",
+          "content": "Perguruan tinggi didorong terus membuka ruang dialog lintas komunitas guna memperkuat nilai toleransi serta kebangsaan sejak bangku kuliah."
+        }
+      ],
+      "comments": [],
+      "isTopFeatured": true,
+      "popularRank": 4,
+      "viewsCount": 28750,
+      "type": "article"
+    },
+    {
+      "id": "art-5",
+      "slug": "proyek-giant-sea-wall-telan-rp-1840-triliun",
+      "title": "Proyek Giant Sea Wall Telan Rp 1.840 Triliun, Prabowo Sebut Tak Bisa Ditunda",
+      "excerpt": "Pemerintah menekankan urgensi pembangunan tanggul laut raksasa di pantai utara Jawa untuk melindungi jutaan warga dari ancaman rob jangka panjang.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Infrastruktur",
+      "author": "Nadia Putri",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 10:45 WIB",
+      "timeAgo": "2 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-infrastructure.png",
+        "alt": "Peninjauan proyek infrastruktur strategis nasional",
+        "caption": "Foto: Kesiapan tim teknis dalam peninjauan pembangunan proyek infrastruktur strategis."
+      },
+      "tags": ["giant sea wall", "infrastruktur", "pantura", "iklim"],
+      "summaryPoints": [
+        "Proyek tanggul laut sepanjang pantai utara Jawa diproyeksikan menjadi pelindung kawasan industri dan permukiman pesisir.",
+        "Skema pembiayaan campuran pemerintah dan investasi swasta tengah difinalisasi.",
+        "Pembangunan dilakukan bertahap dengan prioritas titik rawan penurunan muka tanah."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Pemerintah menegaskan bahwa pembangunan proyek tanggul laut raksasa atau Giant Sea Wall di kawasan pantai utara Jawa merupakan agenda mendesak demi melindungi pusat ekonomi nasional dari banjir rob."
+        },
+        {
+          "type": "paragraph",
+          "content": "Kajian teknis lintas kementerian menunjukkan penurunan muka tanah di sejumlah kota pesisir memerlukan rekayasa perlindungan permanen yang terintegrasi dengan pengelolaan sumber daya air."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-501",
+          "author": "Rudi Hartono",
+          "avatarColor": "orange",
+          "timeAgo": "1 jam yang lalu",
+          "content": "Semoga kajian lingkungan dan dampak sosial bagi nelayan pesisir juga benar-benar diperhatikan.",
+          "likes": 31,
+          "dislikes": 2,
+          "repliesCount": 0
+        }
+      ],
+      "isTopFeatured": true,
+      "popularRank": 5,
+      "viewsCount": 27400,
+      "type": "article"
+    },
+    {
+      "id": "art-6",
+      "slug": "menteri-pu-wanti-wanti-pegawai-standby-24-jam-siaga-bencana",
+      "title": "Menteri PU Wanti-wanti Pegawai Standby 24 Jam 7 Hari Siaga Bencana Infrastruktur",
+      "excerpt": "Menjelang puncak musim hujan, jajaran Kementerian Pekerjaan Umum menyiagakan alat berat di titik rawan longsor dan banjir.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Nasional",
+      "author": "Bagus Pratama",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 10:15 WIB",
+      "timeAgo": "2 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-infrastructure.png",
+        "alt": "Apel siaga pegawai PU bersama alat berat ekskavator",
+        "caption": "Foto: Apel kesiapsiagaan petugas dan alat berat Kementerian PU menghadapi cuaca ekstrem."
+      },
+      "tags": ["kementerian pu", "siaga bencana", "infrastruktur", "jalan nasional"],
+      "summaryPoints": [
+        "Seluruh balai besar jalan nasional diminta menyiagakan posko darurat 24 jam.",
+        "Ratusan unit alat berat ditempatkan di koridor strategis lintas Sumatera, Jawa, dan Sulawesi.",
+        "Koordinasi cepat dengan BNPB dan pemerintah daerah diperkuat untuk penanganan jalur terputus."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Menteri Pekerjaan Umum menginstruksikan seluruh jajaran pegawai di lapangan agar bersiaga penuh selama 24 jam tujuh hari menghadapi potensi cuaca ekstrem yang dapat mengganggu konektivitas jalan nasional."
+        },
+        {
+          "type": "paragraph",
+          "content": "Langkah ini memastikan mobilitas logistik serta keselamatan pengguna jalan tetap terjamin apabila terjadi genangan atau longsor di jalur utama."
+        }
+      ],
+      "comments": [],
+      "isTopFeatured": true,
+      "viewsCount": 19500,
+      "type": "article"
+    },
+    {
+      "id": "art-7",
+      "slug": "arsenal-diimbangi-brentford-karena-buang-buang-peluang",
+      "title": "Arsenal Diimbangi Brentford karena Buang-buang Peluang di Babak Kedua",
+      "excerpt": "Meski tampil dominan sejak menit awal, The Gunners harus puas berbagi satu poin setelah gagal memaksimalkan sejumlah peluang emas.",
+      "category": "detikSport",
+      "categorySlug": "detiksport",
+      "subCategory": "Sepakbola",
+      "author": "Bayu Mahendra",
+      "authorRole": "Tim detikSport",
+      "publishedAt": "Kamis, 03 Des 2026 09:30 WIB",
+      "timeAgo": "3 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-football-hd.png",
+        "alt": "Duel pemain sepak bola di lapangan hijau",
+        "caption": "Foto: Persaingan ketat di lini tengah pada laga lanjutan liga domestik."
+      },
+      "tags": ["arsenal", "brentford", "liga inggris", "sepakbola"],
+      "summaryPoints": [
+        "Arsenal mencatat lebih dari 65 persen penguasaan bola sepanjang pertandingan.",
+        "Penyelesaian akhir yang kurang klinis membuat keunggulan satu gol berhasil disamakan tim tamu.",
+        "Pelatih menilai fokus transisi bertahan perlu segera dibenahi sebelum laga akhir pekan."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "London - Arsenal harus puas meraih satu poin setelah bermain imbang menghadapi Brentford dalam laga lanjutan liga yang berlangsung ketat hingga peluit panjang."
+        },
+        {
+          "type": "paragraph",
+          "content": "Sejumlah peluang matang di depan gawang gagal dikonversi menjadi gol tambahan sehingga memberi celah bagi Brentford untuk mencuri gol penyama kedudukan lewat serangan balik cepat."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-701",
+          "author": "Kevin Alamsyah",
+          "avatarColor": "red",
+          "timeAgo": "2 jam yang lalu",
+          "content": "Lini depan butuh ketenangan ekstra di 15 menit terakhir, terlalu banyak tembakan terburu-buru.",
+          "likes": 19,
+          "dislikes": 1,
+          "repliesCount": 0
+        }
+      ],
+      "isTopFeatured": true,
+      "viewsCount": 25100,
+      "type": "article"
+    },
+    {
+      "id": "art-8",
+      "slug": "jorginho-sebut-timnas-italia-mirip-brasil",
+      "title": "Jorginho Sebut Timnas Italia Kini Mirip Brasil dalam Penguasaan Bola",
+      "excerpt": "Gelandang berpengalaman itu menilai gaya bermain Gli Azzurri semakin cair dan berani membangun serangan dari lini belakang.",
+      "category": "detikSport",
+      "categorySlug": "detiksport",
+      "subCategory": "Sepakbola",
+      "author": "Bayu Mahendra",
+      "authorRole": "Tim detikSport",
+      "publishedAt": "Kamis, 03 Des 2026 09:00 WIB",
+      "timeAgo": "3 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-football-hd.png",
+        "alt": "Pemain timnas bertanding di stadion internasional",
+        "caption": "Foto: Skuad tim nasional menjalani pertandingan uji coba internasional."
+      },
+      "tags": ["jorginho", "italia", "sepakbola", "timnas"],
+      "summaryPoints": [
+        "Skuad muda Italia dinilai memiliki kepercayaan diri tinggi dalam memainkan umpan pendek.",
+        "Adaptasi taktik baru memberi keseimbangan lebih baik antara penguasaan bola dan pressing."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Roma - Gelandang senior Jorginho memuji perkembangan gaya bermain Timnas Italia yang dinilainya semakin atraktif dan berani mengontrol tempo permainan."
+        },
+        {
+          "type": "paragraph",
+          "content": "Menurutnya, kombinasi pemain muda penuh energi dan pemain berpengalaman menciptakan atmosfer positif di ruang ganti menjelang turnamen besar."
+        }
+      ],
+      "comments": [],
+      "viewsCount": 16200,
+      "type": "article"
+    },
+    {
+      "id": "art-9",
+      "slug": "kotim-siapkan-1000-bibit-pohon-lahan-bekas-karhutla",
+      "title": "Kotim Siapkan 1.000 Bibit Pohon, Lahan Bekas Karhutla Jadi Sasaran Penghijauan",
+      "excerpt": "Pemerintah daerah bersama relawan lingkungan mulai menanam kembali ribuan bibit tanaman endemik di lahan gambut terdampak kebakaran.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Kalimantan",
+      "author": "Yusuf Maulana",
+      "authorRole": "Kontributor Daerah",
+      "publishedAt": "Kamis, 03 Des 2026 08:45 WIB",
+      "timeAgo": "1 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-karhutla-hd.png",
+        "alt": "Relawan menanam bibit pohon di lahan bekas karhutla",
+        "caption": "Foto: Penanaman bibit pohon di kawasan bekas lahan terbakar Kabupaten Kotawaringin Timur."
+      },
+      "tags": ["karhutla", "penghijauan", "kalimantan", "lingkungan"],
+      "summaryPoints": [
+        "Sebanyak 1.000 bibit pohon produktif dan tanaman keras disiapkan untuk pemulihan ekosistem.",
+        "Masyarakat sekitar dilibatkan langsung dalam perawatan dan pengawasan sekat bakar."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Sampit - Pemerintah Kabupaten Kotawaringin Timur bersama komunitas peduli lingkungan mulai melakukan rehabilitasi lahan bekas kebakaran hutan dan lahan (karhutla) dengan menyiapkan 1.000 bibit pohon."
+        },
+        {
+          "type": "paragraph",
+          "content": "Langkah pemulihan vegetasi tersebut diharapkan mampu memulihkan kelembapan tanah gambut sekaligus mencegah terulangnya kebakaran pada musim kemarau mendatang."
+        }
+      ],
+      "comments": [],
+      "viewsCount": 14800,
+      "type": "article"
+    },
+    {
+      "id": "art-10",
+      "slug": "transjakarta-tunggu-keputusan-pemprov-dki-soal-tarif",
+      "title": "Transjakarta Tunggu Keputusan Pemprov DKI soal Kenaikan Tarif Layanan 2027",
+      "excerpt": "Manajemen memastikan kajian penyesuaian tarif tetap mempertimbangkan daya beli penumpang serta kualitas armada listrik.",
+      "category": "detikNews",
+      "categorySlug": "detiknews",
+      "subCategory": "Megapolitan",
+      "author": "Rina Oktaviani",
+      "authorRole": "Tim detikNews",
+      "publishedAt": "Kamis, 03 Des 2026 08:15 WIB",
+      "timeAgo": "4 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-jakarta-city-hd.png",
+        "alt": "Bus Transjakarta melintas di koridor jalan utama Jakarta",
+        "caption": "Foto: Armada bus perkotaan beroperasi melayani penumpang di jalur protokol Jakarta."
+      },
+      "tags": ["transjakarta", "pemprov dki", "transportasi umum", "jakarta"],
+      "summaryPoints": [
+        "Tarif reguler Rp 3.500 hingga kini belum berubah sejak pertama kali diterapkan.",
+        "Setiap penyesuaian tarif akan menunggu evaluasi menyeluruh dan persetujuan Pemprov DKI bersama DPRD."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - PT Transportasi Jakarta (Transjakarta) menyatakan masih menunggu keputusan resmi Pemerintah Provinsi DKI Jakarta terkait rencana evaluasi tarif layanan untuk tahun anggaran mendatang."
+        },
+        {
+          "type": "paragraph",
+          "content": "Saat ini fokus utama operator tetap pada penambahan armada bus listrik ramah lingkungan serta ketepatan waktu kedatangan bus di seluruh koridor."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c-1001",
+          "author": "Taufik Hidayat",
+          "avatarColor": "teal",
+          "timeAgo": "3 jam yang lalu",
+          "content": "Kalau layanan makin tepat waktu dan armada bersih, semoga tarifnya tetap terjangkau bagi pekerja harian.",
+          "likes": 22,
+          "dislikes": 0,
+          "repliesCount": 0
+        }
+      ],
+      "viewsCount": 21900,
+      "type": "article"
+    },
+    {
+      "id": "art-11",
+      "slug": "parkir-horor-di-lawang-sewu-viral-pengelola-beri-penjelasan",
+      "title": "Parkir 'Horor' di Lawang Sewu Viral, Pengelola Wisata dan Dishub Turun Tangan",
+      "excerpt": "Dinas Perhubungan Kota Semarang menertibkan tarif parkir liar di sekitar kawasan cagar budaya Lawang Sewu setelah keluhan wisatawan ramai di media sosial.",
+      "category": "detikTravel",
+      "categorySlug": "detiktravel",
+      "subCategory": "Destinasi",
+      "author": "Dian Kusuma",
+      "authorRole": "Tim detikTravel",
+      "publishedAt": "Kamis, 03 Des 2026 07:45 WIB",
+      "timeAgo": "5 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-lawang-sewu-hd.png",
+        "alt": "Gedung bersejarah Lawang Sewu Semarang pada senja hari",
+        "caption": "Foto: Kawasan cagar budaya Lawang Sewu Semarang yang ramai dikunjungi wisatawan."
+      },
+      "tags": ["lawang sewu", "semarang", "wisata", "viral"],
+      "summaryPoints": [
+        "Dishub Semarang memasang papan informasi tarif resmi di area sekitar lokasi wisata.",
+        "Wisatawan diimbau memarkirkan kendaraan di kantong parkir resmi yang memiliki karcis tercetak."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Semarang - Keluhan wisatawan mengenai tarif parkir yang melonjak di luar ketentuan di sekitar kawasan wisata Lawang Sewu mendapat respons cepat dari pengelola dan Dinas Perhubungan setempat."
+        },
+        {
+          "type": "paragraph",
+          "content": "Petugas gabungan kini melakukan patroli rutin pada akhir pekan serta mengarahkan pengunjung menggunakan kantong parkir resmi yang telah ditetapkan pemerintah kota."
+        }
+      ],
+      "comments": [],
+      "viewsCount": 33500,
+      "type": "photo"
+    },
+    {
+      "id": "art-12",
+      "slug": "ratusan-ribu-mobil-suv-listrik-ditarik-karena-pembaruan-sistem",
+      "title": "2 Orang Terluka, Ratusan Ribu Mobil SUV Ini Harus Ditarik untuk Pembaruan Sistem",
+      "excerpt": "Pabrikan otomotif global mengumumkan kampanye perbaikan massal perangkat lunak pengereman dan sensor keselamatan pada lini SUV terbaru.",
+      "category": "detikOto",
+      "categorySlug": "detikoto",
+      "subCategory": "Mobil",
+      "author": "Arif Budiman",
+      "authorRole": "Tim detikOto",
+      "publishedAt": "Kamis, 03 Des 2026 07:10 WIB",
+      "timeAgo": "5 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-auto-hd.png",
+        "alt": "Mobil SUV modern terparkir di ruang pamer otomotif",
+        "caption": "Foto: Model SUV modern yang mendapat pembaruan sistem keselamatan berkala."
+      },
+      "tags": ["recall mobil", "otomotif", "suv", "keselamatan"],
+      "summaryPoints": [
+        "Kampanye penarikan kembali dilakukan gratis di seluruh bengkel resmi tanpa biaya suku cadang.",
+        "Pembaruan perangkat lunak dapat dilakukan dalam waktu kurang dari satu jam."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Produsen otomotif ternama mengeluarkan pemberitahuan penarikan kembali (recall) terhadap ratusan ribu unit SUV produksi terbaru guna melakukan kalibrasi ulang modul pengereman elektronik."
+        },
+        {
+          "type": "paragraph",
+          "content": "Pemilik kendaraan diimbau memeriksa nomor rangka melalui situs resmi dealer atau langsung mengunjungi bengkel resmi terdekat untuk mendapatkan pemeriksaan gratis."
+        }
+      ],
+      "comments": [],
+      "viewsCount": 18400,
+      "type": "article"
+    },
+    {
+      "id": "art-13",
+      "slug": "bmkg-ungkap-daerah-berpotensi-cuaca-buruk-saat-libur-nataru",
+      "title": "BMKG Ungkap Daerah Berpotensi Cuaca Buruk Saat Libur Nataru, Ini Daftarnya",
+      "excerpt": "Masyarakat yang berencana melakukan perjalanan darat maupun penyeberangan laut diimbau memantau prakiraan cuaca terkini.",
+      "category": "20Detik",
+      "categorySlug": "20detik",
+      "subCategory": "Berita Video",
+      "author": "Tim 20Detik",
+      "authorRole": "Video Redaksi",
+      "publishedAt": "Kamis, 03 Des 2026 06:50 WIB",
+      "timeAgo": "6 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-live-studio-hd.png",
+        "alt": "Laporan video prakiraan cuaca BMKG di studio berita",
+        "caption": "Video: Paparan analisis potensi hujan lebat dan gelombang tinggi menjelang libur akhir tahun."
+      },
+      "tags": ["bmkg", "cuaca ekstrem", "nataru", "20detik"],
+      "summaryPoints": [
+        "Potensi hujan intensitas sedang hingga lebat diprediksi melanda sebagian wilayah Jawa, Sumatera Selatan, dan Sulawesi.",
+        "BMKG menyediakan pembaruan informasi berbasis aplikasi untuk memantau rute perjalanan."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengingatkan masyarakat untuk mewaspadai dinamika atmosfer yang memicu peningkatan curah hujan menjelang libur Natal dan Tahun Baru."
+        },
+        {
+          "type": "video",
+          "videoTitle": "20Detik: Daftar Wilayah Siaga Cuaca Ekstrem Akhir Tahun",
+          "videoDuration": "01:45"
+        }
+      ],
+      "comments": [],
+      "viewsCount": 22300,
+      "type": "video",
+      "duration": "01:45"
+    },
+    {
+      "id": "art-14",
+      "slug": "cara-cek-syarat-pembuatan-skck-online-terbaru-biaya",
+      "title": "SKCK Online: Cara, Syarat dan Biaya Pembuatan Terbaru Lewat Aplikasi Resmi",
+      "excerpt": "Masyarakat kini dapat mendaftar pembuatan Surat Keterangan Catatan Kepolisian secara daring dari rumah sebelum mengambil fisik dokumen.",
+      "category": "detikInet",
+      "categorySlug": "detikinet",
+      "subCategory": "Panduan Digital",
+      "author": "Sari Wulandari",
+      "authorRole": "Tim detikInet",
+      "publishedAt": "Kamis, 03 Des 2026 06:15 WIB",
+      "timeAgo": "6 jam yang lalu",
+      "image": {
+        "src": "/images/news/news-skck-hd.png",
+        "alt": "Pelayanan publik berbasis digital bagi warga",
+        "caption": "Foto: Kemudahan layanan administrasi publik melalui registrasi aplikasi daring."
+      },
+      "tags": ["skck online", "layanan publik", "teknologi", "aplikasi"],
+      "summaryPoints": [
+        "Pendaftaran dilakukan melalui aplikasi resmi dengan melampirkan KTP, KK, akta lahir, dan pas foto.",
+        "Biaya penerbitan sesuai ketentuan PNBP adalah Rp 30.000 yang dibayarkan lewat metode nontunai."
+      ],
+      "body": [
+        {
+          "type": "paragraph",
+          "content": "Jakarta - Layanan pembuatan Surat Keterangan Catatan Kepolisian (SKCK) kini semakin ringkas melalui integrasi pendaftaran daring sehingga pemohon tidak perlu antre lama di kantor pelayanan."
+        },
+        {
+          "type": "paragraph",
+          "content": "Pemohon cukup mengunggah dokumen identitas secara digital, memilih lokasi pengambilan, lalu melakukan pembayaran resmi sebelum mengambil berkas tercetak."
+        }
+      ],
+      "comments": [],
+      "viewsCount": 29600,
+      "type": "article"
+    }
+  ],
+  "footerColumns": [
+    {
+      "title": "Kategori",
+      "columns": 2,
+      "links": [
+        { "label": "detikNews", "href": "/?category=detiknews" },
+        { "label": "detikTravel", "href": "/?category=detiktravel" },
+        { "label": "detikFinance", "href": "/?category=detikfinance" },
+        { "label": "detikFood", "href": "/?category=detikfood" },
+        { "label": "detikHot", "href": "/?category=detikhot" },
+        { "label": "detikHealth", "href": "/?category=detikhealth" },
+        { "label": "detikInet", "href": "/?category=detikinet" },
+        { "label": "Wolipop", "href": "/?category=wolipop" },
+        { "label": "detikSport", "href": "/?category=detiksport" },
+        { "label": "20Detik", "href": "/?category=20detik" },
+        { "label": "detikOto", "href": "/?category=detikoto" },
+        { "label": "detikFoto", "href": "/?category=detiknews" },
+        { "label": "Sepakbola", "href": "/?category=detiksport" },
+        { "label": "detikEdu", "href": "/?category=detiknews" }
+      ]
+    },
+    {
+      "title": "Layanan",
+      "columns": 1,
+      "links": [
+        { "label": "berbuatbaik.id", "href": "#layanan" },
+        { "label": "Pasang Mata", "href": "#layanan" },
+        { "label": "adsmart", "href": "#layanan" },
+        { "label": "detikEvent", "href": "#layanan" },
+        { "label": "Signature Awards", "href": "#layanan" },
+        { "label": "Trans Snow World", "href": "#layanan" },
+        { "label": "Trans Studio", "href": "#layanan" },
+        { "label": "Bingkai.id", "href": "#layanan" },
+        { "label": "Flying Over Indonesia", "href": "#layanan" },
+        { "label": "For Your Business", "href": "#layanan" },
+        { "label": "detikcomads", "href": "#layanan" }
+      ]
+    },
+    {
+      "title": "Informasi",
+      "columns": 1,
+      "links": [
+        { "label": "Redaksi", "href": "#informasi" },
+        { "label": "Pedoman Media Siber", "href": "#informasi" },
+        { "label": "Karir", "href": "#informasi" },
+        { "label": "Kotak Pos", "href": "#informasi" },
+        { "label": "Media Partner", "href": "#informasi" },
+        { "label": "Info Iklan", "href": "#informasi" },
+        { "label": "Privacy Policy", "href": "#informasi" },
+        { "label": "Disclaimer", "href": "#informasi" }
+      ]
+    },
+    {
+      "title": "Jaringan Media",
+      "columns": 1,
+      "links": [
+        { "label": "CNN Indonesia", "href": "#jaringan" },
+        { "label": "CNBC Indonesia", "href": "#jaringan" },
+        { "label": "Haibunda", "href": "#jaringan" },
+        { "label": "Beautynesia", "href": "#jaringan" },
+        { "label": "Female Daily", "href": "#jaringan" },
+        { "label": "CXO Media", "href": "#jaringan" }
+      ]
+    }
+  ]
+}
