@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { PlayIcon } from "@phosphor-icons/react/dist/ssr";
+import { LazyImage } from "./LazyImage";
 
 type ThumbnailRatio = "16/9" | "16/10" | "4/3" | "3/4" | "square";
 
@@ -9,6 +9,7 @@ interface ThumbnailProps {
   ratio?: ThumbnailRatio;
   sizes?: string;
   preload?: boolean;
+  loading?: "lazy" | "eager";
   isVideo?: boolean;
   duration?: string;
   className?: string;
@@ -28,21 +29,23 @@ export function Thumbnail({
   ratio = "16/10",
   sizes = "(max-width: 768px) 100vw, 480px",
   preload = false,
+  loading,
   isVideo = false,
   duration,
   className = "",
 }: ThumbnailProps) {
   return (
     <div
-      className={`relative overflow-hidden rounded-card bg-surface-muted ${RATIO_CLASSES[ratio]} ${className}`}
+      className={`relative isolate overflow-hidden rounded-card bg-surface-muted ${RATIO_CLASSES[ratio]} ${className}`}
     >
-      <Image
+      <LazyImage
         src={src}
         alt={alt}
         fill
         sizes={sizes}
         preload={preload}
-        className="object-cover transition-transform duration-300 group-hover:scale-105"
+        loading={loading}
+        className="object-cover group-hover:scale-105"
       />
       {isVideo && (
         <span

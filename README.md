@@ -57,3 +57,37 @@ npm run start
 ```
 
 ---
+
+## Fitur & Bagian yang Sudah Selesai
+
+1. **Konfigurasi Tema & Dark Mode (Tailwind CSS v4)**
+   - Seluruh warna semantik, skala tipografi (`text-display`, `text-headline-*`, `text-body*`, `text-caption`, `text-micro`), lebar kontainer (`max-w-site`), jarak (`gap-panel`, `p-card`, `gap-section`), radius, dan rasio thumbnail didaftarkan pada `@theme inline` di [app/globals.css](app/globals.css).
+   - Mendukung **Light Mode** dan **Dark Mode** melalui `data-theme` serta skrip inisialisasi di `<head>` agar bebas kedipan (_zero-FOUC_).
+2. **Halaman Utama / Index (`/`)**
+   - Top bar dengan button **MENU** (membuka _Mega Menu Drawer_ kategori berita, kanal daerah, dan layanan), komponen **Cari Berita** (menampilkan daftar _Yang sedang ramai dicari_, _Promoted_, dan riwayat pencarian lokal), tombol `Daftar detikID` / `Masuk` (dialog demo), dan pengalih tema.
+   - Navbar biru gradasi beserta sub-navbar, serta strip kanal & topik horizontal yang dapat responsive pada layar Mobile.
+   - Grid 5 kartu sorotan atas (Desktop), **Hero Headline** lengkap dengan sub-berita sorotan (atau blok biru kontras di Mobile), strip **20Detik Video Stories**, **Pilihan Editor**, **Live Stream Banner**, **Tag Populer**, **Berita Terpopuler (#1–#5)**, widget **Video & Foto**, serta **Berita Terkini** dengan filter kategori cepat, _Muat Lebih Banyak_.
+3. **Halaman Detail Berita (`/berita/[slug]`)**
+   - Breadcrumb navigasi, kategori, judul utama, penulis & tanggal terbit.
+   - Bilah **Share & Aksi** (Facebook, X, WhatsApp, Salin Tautan dengan umpan balik tersalin, Simpan/Bookmark artikel, dan lompat ke komentar).
+   - Kotak **Ringkasan** poin penting yang _collapsible_.
+   - Pembaca isi artikel dengan pengatur ukuran teks (`Standar / Besar`), sisipan **Baca Juga**, dan preview video terkait.
+   - Bagian **Berita Terkait**, **Rekomendasi Untuk Anda**, **Berita Lainnya**, serta **Kolom Komentar** (tambah komentar baru, urutkan berdasarkan terbaru/terpopuler/balasan terbanyak, dan tombol like).
+4. **Ikon & Arsitektur Next.js**
+   - Seluruh ikon menggunakan `@phosphor-icons/react` (varian `/dist/ssr` di Server Components dan client exports di Client Components).
+   - Komponen dibuat sebagai **Server Component** secara default; direktif `"use client"` hanya dipakai pada elemen yang membutuhkan interaksi pengguna.
+
+---
+
+## Kendala yang Dihadapi
+
+1. **Lampiran Data JSON & Referensi Figma Langsung**: File JSON tidak tersedia pada saat pengiriman email assesment test, sehingga skema dan isi data disusun mandiri di `data/news-data.json` mengacu pada referensi desain UI yang dilampirkan.
+2. **Eksekusi Build Turbopack pada Sandbox**: Proses child-process IPC default `@tailwindcss/turbopack` sempat terhalang koneksi loopback lokal di lingkungan sandbox, yang kemudian diselesaikan dengan mengaktifkan `experimental.turbopackPluginRuntimeStrategy: "workerThreads"` pada `next.config.ts`.
+
+---
+
+## Rencana Peningkatan ke Depannya
+
+- Integrasi API/CMS dinamis lengkap dengan revalidasi bertag (`revalidateTag`) memanfaatkan `cacheComponents` Next.js 16.
+- Penambahan pengujian visual & E2E khusus untuk verifikasi regresi pada viewport `375px`, `768px`, dan `1440px` di mode terang & gelap.
+- Penyediaan halaman khusus indeks arsip (`/indeks`) serta pemutar video interaktif penuh untuk kanal `20Detik`.

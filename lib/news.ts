@@ -29,6 +29,13 @@ export function getPopularTags(): PopularTag[] {
   return dataset.popularTags;
 }
 
+export function getPopularArticles(): Article[] {
+  return dataset.articles
+    .filter((item) => typeof item.popularRank === "number")
+    .sort((a, b) => (a.popularRank ?? 99) - (b.popularRank ?? 99))
+    .slice(0, 5);
+}
+
 export function getSearchTrends() {
   return dataset.searchTrends;
 }
@@ -51,10 +58,7 @@ export function getHomePageData(options?: {
 
   const headline = all.find((item) => item.isHeadline) ?? all[0];
   const topFeatured = all.filter((item) => item.isTopFeatured).slice(0, 5);
-  const popularArticles = all
-    .filter((item) => typeof item.popularRank === "number")
-    .sort((a, b) => (a.popularRank ?? 99) - (b.popularRank ?? 99))
-    .slice(0, 5);
+  const popularArticles = getPopularArticles();
 
   const videoStories = all.filter(
     (item) => item.type === "video" || item.categorySlug === "20detik",
@@ -130,10 +134,7 @@ export function getRelatedAndRecommended(
   const related = [...sameCategory, ...differentCategory].slice(0, 4);
   const recommended = others.slice(0, 6);
   const regional = [...others].reverse().slice(0, 8);
-  const popular = dataset.articles
-    .filter((item) => typeof item.popularRank === "number")
-    .sort((a, b) => (a.popularRank ?? 99) - (b.popularRank ?? 99))
-    .slice(0, 5);
+  const popular = getPopularArticles();
   const latest = others.slice(0, 5);
 
   return { related, recommended, regional, popular, latest };

@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/types/news";
 import { Badge } from "@/components/ui/Badge";
+import { LazyImage } from "@/components/ui/LazyImage";
 import { MetaTimestamp } from "@/components/ui/MetaTimestamp";
 
 interface NewsHeroCardProps {
@@ -14,14 +14,14 @@ export function NewsHeroCard({ headline, subLinks }: NewsHeroCardProps) {
     <section aria-label="Berita Utama">
       <div className="overflow-hidden rounded-feature border border-line bg-brand-navy shadow-card">
         <Link href={`/berita/${headline.slug}`} className="group block">
-          <div className="relative h-hero-mobile w-full overflow-hidden md:h-hero-h">
-            <Image
+          <div className="relative isolate h-hero-mobile w-full overflow-hidden bg-surface-muted md:h-hero-h">
+            <LazyImage
               src={headline.image.src}
               alt={headline.image.alt}
               fill
               preload
               sizes="(max-width: 1024px) 100vw, 820px"
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              className="object-cover group-hover:scale-105"
             />
             <div
               aria-hidden="true"

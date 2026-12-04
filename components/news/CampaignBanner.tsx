@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRightIcon,
@@ -9,6 +8,7 @@ import {
   CaretUpIcon,
 } from "@phosphor-icons/react";
 import type { CampaignBannerData } from "@/types/news";
+import { LazyImage } from "@/components/ui/LazyImage";
 
 interface CampaignBannerProps {
   campaign: CampaignBannerData;
@@ -50,13 +50,13 @@ export function CampaignBanner({ campaign }: CampaignBannerProps) {
               href={`/berita/${campaign.slug}`}
               className="group flex flex-1 items-center gap-card rounded-card bg-campaign-card p-compact transition-shadow hover:shadow-card"
             >
-              <div className="relative h-16 w-24 shrink-0 overflow-hidden rounded-sm sm:h-20 sm:w-32">
-                <Image
+              <div className="relative isolate h-16 w-24 shrink-0 overflow-hidden rounded-sm bg-surface-muted sm:h-20 sm:w-32">
+                <LazyImage
                   src={campaign.imageSrc}
                   alt={campaign.title}
                   fill
                   sizes="256px"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="object-cover group-hover:scale-105"
                 />
               </div>
               <div className="min-w-0 flex-1">

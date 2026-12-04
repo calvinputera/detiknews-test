@@ -29,6 +29,7 @@ export interface ArticleBodyBlock {
   readAlso?: ArticleRelatedLink;
   videoTitle?: string;
   videoDuration?: string;
+  videoSrc?: string;
 }
 
 export interface ArticleComment {
@@ -107,6 +108,7 @@ export interface LiveStreamData {
   title: string;
   viewersCount: string;
   imageSrc: string;
+  videoSrc?: string;
   isLive: boolean;
 }
 

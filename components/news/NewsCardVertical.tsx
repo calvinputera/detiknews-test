@@ -23,7 +23,7 @@ export function NewsCardVertical({
           src={article.image.src}
           alt={article.image.alt}
           ratio={ratio}
-          preload={priority}
+          loading={priority ? "eager" : "lazy"}
           isVideo={article.type === "video"}
           duration={article.duration}
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 384px"

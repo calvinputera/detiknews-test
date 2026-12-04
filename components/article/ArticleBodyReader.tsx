@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { PlayCircleIcon, TextAaIcon } from "@phosphor-icons/react";
 import type { ArticleBodyBlock } from "@/types/news";
+import { LazyImage } from "@/components/ui/LazyImage";
+import { LazyVideo } from "@/components/ui/LazyVideo";
 
 interface ArticleBodyReaderProps {
   blocks: ArticleBodyBlock[];
@@ -71,14 +72,14 @@ export function ArticleBodyReader({
 
           if (block.type === "image" && block.image) {
             return (
-              <figure key={index} className="my-2">
-                <div className="relative aspect-video w-full overflow-hidden rounded-card bg-surface-muted">
-                  <Image
+              <figure key={index} className="group my-2">
+                <div className="relative isolate aspect-video w-full overflow-hidden rounded-card bg-surface-muted">
+                  <LazyImage
                     src={block.image.src}
                     alt={block.image.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, 720px"
-                    className="object-cover"
+                    className="object-cover group-hover:scale-[1.03]"
                   />
                 </div>
                 <figcaption className="mt-1.5 text-micro text-ink-muted">
@@ -92,19 +93,31 @@ export function ArticleBodyReader({
             return (
               <div
                 key={index}
-                className="my-2 flex items-center justify-between gap-card rounded-card border border-line bg-brand-navy p-card text-ink-inverse"
+                className="my-2 overflow-hidden rounded-card border border-line bg-brand-navy text-ink-inverse"
               >
-                <div className="flex items-center gap-compact">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-pill bg-brand-accent text-ink-inverse">
-                    <PlayCircleIcon size={22} weight="fill" />
-                  </span>
-                  <div>
-                    <p className="text-micro font-bold uppercase tracking-wide text-brand-yellow">
-                      Video Terkait • {block.videoDuration ?? "01:30"}
-                    </p>
-                    <p className="text-headline-sm font-bold text-ink-inverse">
-                      {block.videoTitle}
-                    </p>
+                {block.videoSrc && (
+                  <LazyVideo
+                    src={block.videoSrc}
+                    poster={block.image?.src ?? "/images/news/news-live-studio-hd.png"}
+                    alt={block.videoTitle}
+                    sizes="(max-width: 768px) 100vw, 720px"
+                    controls
+                    muted={false}
+                  />
+                )}
+                <div className="flex items-center justify-between gap-card p-card">
+                  <div className="flex items-center gap-compact">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-pill bg-brand-accent text-ink-inverse">
+                      <PlayCircleIcon size={22} weight="fill" />
+                    </span>
+                    <div>
+                      <p className="text-micro font-bold uppercase tracking-wide text-brand-yellow">
+                        Video Terkait • {block.videoDuration ?? "01:30"}
+                      </p>
+                      <p className="text-headline-sm font-bold text-ink-inverse">
+                        {block.videoTitle}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>

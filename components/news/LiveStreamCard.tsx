@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { EyeIcon, PlayIcon, XIcon } from "@phosphor-icons/react";
 import type { LiveStreamData } from "@/types/news";
 import { Badge } from "@/components/ui/Badge";
+import { LazyVideo } from "@/components/ui/LazyVideo";
 
 interface LiveStreamCardProps {
   live: LiveStreamData;
@@ -39,14 +39,16 @@ export function LiveStreamCard({ live }: LiveStreamCardProps) {
           aria-label={
             isPlaying ? "Jeda siaran langsung" : "Putar siaran langsung"
           }
-          className="group relative col-span-5 min-h-24 overflow-hidden text-left cursor-pointer"
+          className="group relative isolate col-span-5 min-h-24 overflow-hidden bg-surface-live text-left cursor-pointer"
         >
-          <Image
-            src={live.imageSrc}
+          <LazyVideo
+            src={live.videoSrc}
+            poster={live.imageSrc}
             alt={live.title}
-            fill
             sizes="320px"
-            className="object-cover transition-transform duration-300 group-hover:scale-105"
+            fill
+            playing={isPlaying}
+            posterClassName="object-cover group-hover:scale-105"
           />
           <div className="absolute inset-0 flex items-center justify-center bg-black/25">
             <span className="flex h-9 w-9 items-center justify-center rounded-pill bg-brand-danger/90 text-ink-inverse shadow-card">

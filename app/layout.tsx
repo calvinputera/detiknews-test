@@ -38,6 +38,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     <html
       lang="id"
       data-theme="light"
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${plusJakartaSans.variable} ${geistMono.variable} h-full antialiased`}
     >

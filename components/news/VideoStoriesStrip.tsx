@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import {
   CaretLeftIcon,
@@ -9,6 +8,7 @@ import {
   PlayCircleIcon,
 } from "@phosphor-icons/react";
 import type { Article } from "@/types/news";
+import { LazyImage } from "@/components/ui/LazyImage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 interface VideoStoriesStripProps {
@@ -52,14 +52,14 @@ export function VideoStoriesStrip({ stories }: VideoStoriesStripProps) {
             <Link
               key={story.id}
               href={`/berita/${story.slug}`}
-              className="group relative h-story-h w-story-w shrink-0 overflow-hidden rounded-feature bg-brand-navy shadow-card"
+              className="group relative isolate h-story-h w-story-w shrink-0 overflow-hidden rounded-feature bg-brand-navy shadow-card"
             >
-              <Image
+              <LazyImage
                 src={story.image.src}
                 alt={story.image.alt}
                 fill
                 sizes="264px"
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                className="object-cover group-hover:scale-105"
               />
               <div
                 aria-hidden="true"
